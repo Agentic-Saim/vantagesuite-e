@@ -1,0 +1,47 @@
+*.pyc
+*.py~
+.DS_Store
+conf.py
+latest_updates.json
+.wnf-lang-status
+*.egg-info
+dist/
+erpnext/public/dist
+erpnext/docs/current
+*.swp
+*.swo
+__pycache__
+*~
+.idea/
+.vscode/
+.helix/
+node_modules/
+.backportrc.json
+# Aider AI Chat
+.aider*
+
+# Editor / AI tooling (never publish)
+.cursor/
+.cursorrules
+.cursorignore
+.cursorindexingignore
+*.mdc
+.cursormemory
+*.cursormemory
+AGENTS.md
+
+# Secrets and dependencies
+.env
+.env.*
+!.env.example
+*.pem
+node_modules/
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+dist/
+build/
+*.egg-info/
+.DS_Store
+Thumbs.db
