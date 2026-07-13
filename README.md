@@ -1,5 +1,5 @@
-<div align="center">
-    <a href="https://github.com/m-shamim09/vantagesuite-e">
+﻿<div align="center">
+    <a href="https://github.com/agentic-saim09/vantagesuite-e">
 	<img src="./vantagesuite-e/public/images/vantage-logo.png" alt="vantagesuite-e Logo" height="200px"/>
     </a>
     <h1>vantagesuite-e</h1>
@@ -40,7 +40,7 @@ vantagesuite-e leverages the most advanced technologies to ensure speed, securit
 If you have Docker and Docker Compose installed, you can get vantagesuite-e up and running in minutes:
 
 ```bash
-git clone https://github.com/m-shamim09/vantagesuite-e
+git clone https://github.com/agentic-saim09/vantagesuite-e
 cd vantagesuite-e
 # Follow the deployment instructions in the wiki (coming soon)
 ```
@@ -53,7 +53,7 @@ For developers looking to contribute or customize:
 2.  Create a new site: `bench new-site vantage.local`.
 3.  Get and install the app:
     ```bash
-    bench get-app https://github.com/m-shamim09/vantagesuite-e
+    bench get-app https://github.com/agentic-saim09/vantagesuite-e
     bench --site vantage.local install-app vantagesuite-e
     ```
 
@@ -81,8 +81,8 @@ We welcome contributions! If you have ideas for improvements or find any issues,
 
 ## Author & Contact
 
-- **Author:** Muhammad Shamim
-- **GitHub:** [@m-shamim09](https://github.com/m-shamim09)
-- **Email:** [mshamim.work@gmail.com](mailto:mshamim.work@gmail.com)
-- **Profile:** https://github.com/m-shamim09
+- **Author:** Agentic Saim
+- **GitHub:** [@agentic-saim09](https://github.com/agentic-saim09)
+- **Email:** [agenticsaim.work@gmail.com](mailto:agenticsaim.work@gmail.com)
+- **Profile:** https://github.com/agentic-saim09
 
